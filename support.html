@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ComplianceKit Support</title>
+  <meta name="description" content="Help, answers and contact information for ComplianceKit, plus the sources of its security guidance.">
+  <link rel="icon" href="images/icon.png">
+  <link rel="apple-touch-icon" href="images/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html"><img src="images/icon.png" alt="">ComplianceKit</a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="index.html">Overview</a>
+        <a href="support.html" aria-current="page">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="prose">
+    <h1>Support</h1>
+    <p class="updated">Help with ComplianceKit for Mac, iPhone, iPad and Apple Vision Pro.</p>
+
+    <div class="callout">
+      <p><strong>Contact</strong><br>
+      Questions, bug reports and feature requests: <a href="mailto:ekkehard@mac.com?subject=ComplianceKit%20Support">ekkehard@mac.com</a>.
+      Please include your device, its OS version and the app version, found in the App Store.</p>
+    </div>
+
+    <h2>Getting started</h2>
+    <ol>
+      <li>Open ComplianceKit and choose <strong>Open Latest mSCP</strong>. The app downloads the latest stable mSCP release and the Linux rules from NIST’s public GitHub repositories. After that, everything is available offline.</li>
+      <li>In <strong>Baselines</strong>, choose an operating system and a version, then select a baseline.</li>
+      <li>The original guidance is read-only. Create a persona, or choose <strong>Tailor in Default</strong>, to enforce, document or exclude rules.</li>
+      <li>Choose <strong>Generate</strong>, then <strong>Prepare Artifacts</strong>, review the files, and choose <strong>Save Artifacts</strong>.</li>
+    </ol>
+
+    <h2>Frequently asked questions</h2>
+
+    <details>
+      <summary>Where are my generated artifacts saved?</summary>
+      <p>On the Mac, in a ComplianceKit folder you choose the first time you save, usually ~/ComplianceKit. On iPhone, iPad and Apple Vision Pro, in the ComplianceKit folder in the Files app. Each folder is organized by operating system, release, baseline, persona and the version you enter on the Generate screen. <strong>Show in Finder</strong> or <strong>Show in Files</strong> opens it.</p>
+    </details>
+
+    <details>
+      <summary>Why did saving replace my earlier artifacts?</summary>
+      <p>Saving the same version again replaces that version’s folder, so no outdated files linger. To keep both, change the Version field in Generate’s Settings before saving.</p>
+    </details>
+
+    <details>
+      <summary>What is a persona?</summary>
+      <p>A persona is a named set of tailoring for one operating system release, such as “Engineering Macs”. A persona can inherit from another, building on its parent’s changes. “Original” is the unchanged NIST content and can’t be edited.</p>
+    </details>
+
+    <details>
+      <summary>Prepare Artifacts says rules set a value to different values.</summary>
+      <p>Some official baselines include two rules that configure the same setting differently, such as smartcard certificate trust set to High and to Moderate. A device can enforce only one value, so ComplianceKit asks you to keep one rule; the other is excluded with a reason you can edit.</p>
+    </details>
+
+    <details>
+      <summary>Can ComplianceKit check my device’s compliance?</summary>
+      <p>On the Mac, the Compliance section runs a baseline’s read-only check commands and shows a summary. It never runs fix commands or the generated deployment scripts. On iPhone, iPad and Apple Vision Pro, generated scripts are exported as files and never executed.</p>
+    </details>
+
+    <details>
+      <summary>Can I use my own mSCP repository or a different branch?</summary>
+      <p>Yes. Open Repository Settings to choose another branch of either NIST project, or a local or remote mSCP repository of your own.</p>
+    </details>
+
+    <details>
+      <summary>Some Linux draft rules couldn’t be read.</summary>
+      <p>Draft branches of the Linux Security Compliance Project can contain rules still in progress. ComplianceKit leaves out rules it can’t read and tells you how many. Choose the published Linux rules in Repository Settings to avoid drafts.</p>
+    </details>
+
+    <h2 id="sources">Sources and attribution</h2>
+    <p>ComplianceKit doesn’t write its own security guidance. It downloads, displays and helps you tailor the content of two open-source projects led by the National Institute of Standards and Technology (NIST):</p>
+
+    <div class="callout">
+      <p><strong>macOS Security Compliance Project (mSCP)</strong><br>
+      <a href="https://github.com/usnistgov/macos_security">github.com/usnistgov/macos_security</a><br>
+      Security baselines, rules and guidance for macOS, iOS and iPadOS, and visionOS. This work includes contributions from the United States Government, members of the public, and Apple Inc. Licensed under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License (CC BY 4.0)</a>, except as otherwise noted in the project.</p>
+    </div>
+
+    <div class="callout">
+      <p><strong>Linux Security Compliance Project (LSCP)</strong><br>
+      <a href="https://github.com/usnistgov/linux_security">github.com/usnistgov/linux_security</a><br>
+      Security baselines and rules for Ubuntu and Red Hat. This work includes contributions from the United States Government and members of the public. Licensed under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License (CC BY 4.0)</a>, except as otherwise noted in the project.</p>
+    </div>
+
+    <p>Thank you to the NIST teams and every contributor to these projects. Their work makes ComplianceKit possible.</p>
+    <p><strong>Changes.</strong> ComplianceKit presents this content unmodified as “Original”. Tailoring in a persona changes it: rules you exclude, document or edit, organization-defined values you set, and rules you add are applied to the artifacts you generate, and the generated guidance records these changes. Generated artifacts are derived from the NIST content and remain subject to its CC BY 4.0 license.</p>
+    <p><strong>No endorsement.</strong> ComplianceKit is an independent tool and is not affiliated with, sponsored by or endorsed by NIST, the United States Government or Apple Inc. A tailored baseline is not a certification of compliance.</p>
+    <p>Baseline frameworks referenced by the guidance include NIST SP 800-53 and 800-171, <a href="https://www.cisecurity.org/cis-benchmarks">CIS Benchmarks</a>, <a href="https://www.cyber.mil/stigs/">DISA STIGs</a>, CNSSI-1253 and CMMC. These names belong to their respective owners.</p>
+  </main>
+
+  <footer>
+    <nav aria-label="Footer">
+      <a href="index.html">Overview</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+    <p>© 2026 Ekkehard Koch</p>
+  </footer>
+</body>
+</html>
