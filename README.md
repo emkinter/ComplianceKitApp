@@ -11,11 +11,22 @@
 </p>
 
 <p align="center">
+  <a href="https://apps.apple.com/app/id6842030660">App Store</a> ·
   <a href="https://emkinter.github.io/ComplianceKitApp/">Website</a> ·
   <a href="https://emkinter.github.io/ComplianceKitApp/support.html">Support</a> ·
   <a href="https://emkinter.github.io/ComplianceKitApp/privacy.html">Privacy Policy</a> ·
   <a href="https://emkinter.github.io/ComplianceKitApp/support.html#sources">Sources and Attribution</a>
 </p>
+
+## Download
+
+| Platform | App Store |
+| --- | --- |
+| iPhone and iPad | [ComplianceKit for iOS and iPadOS](https://apps.apple.com/app/id6842030660?platform=iphone) |
+| Mac | [ComplianceKit for macOS](https://apps.apple.com/app/id6842030660?platform=mac) |
+| Apple Vision Pro | [ComplianceKit for visionOS](https://apps.apple.com/app/id6842030660?platform=vision) |
+
+One purchase covers every platform: download ComplianceKit on each of your devices with the same Apple Account.
 
 ---
 
