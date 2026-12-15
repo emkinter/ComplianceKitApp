@@ -14,6 +14,7 @@
   <a href="https://apps.apple.com/app/id6842030660">App Store</a> ·
   <a href="https://emkinter.github.io/ComplianceKitApp/">Website</a> ·
   <a href="https://emkinter.github.io/ComplianceKitApp/support.html">Support</a> ·
+  <a href="https://emkinter.github.io/ComplianceKitApp/reference-links.html">Reference Links</a> ·
   <a href="https://emkinter.github.io/ComplianceKitApp/privacy.html">Privacy Policy</a> ·
   <a href="https://emkinter.github.io/ComplianceKitApp/support.html#sources">Sources and Attribution</a>
 </p>
@@ -56,6 +57,10 @@ ComplianceKit brings NIST’s [macOS Security Compliance Project (mSCP)](https:/
 - Set organization-defined values, edit rule text, and add custom rules or rules from other baselines
 - Conflicting rules, such as two rules setting the same profile value, are caught before export
 
+### Reference links
+- References such as NIST 800-53 controls and CCIs, and framework tags, open their web pages
+- Administrators can change every link with `defaults` or a configuration profile on the Mac, or MDM managed app configuration on iPhone, iPad and Apple Vision Pro; see [Configuring Reference Links](https://emkinter.github.io/ComplianceKitApp/reference-links.html)
+
 ### Generate and export
 - Configuration profiles, Declarative Device Management declarations, compliance and restore scripts, guidance in Markdown, HTML and PDF, an Excel workbook and a manifest
 - Inspect every file before saving; each version of your artifacts gets its own folder
@@ -68,6 +73,7 @@ ComplianceKit brings NIST’s [macOS Security Compliance Project (mSCP)](https:/
 | [Website](https://emkinter.github.io/ComplianceKitApp/) | Introduction to the app, screenshots and features ([index.html](index.html)) |
 | [Support](https://emkinter.github.io/ComplianceKitApp/support.html) | Getting started, frequently asked questions and contact ([support.html](support.html)) |
 | [Sources and Attribution](https://emkinter.github.io/ComplianceKitApp/support.html#sources) | The NIST projects ComplianceKit is built on, and their licenses |
+| [Configuring Reference Links](https://emkinter.github.io/ComplianceKitApp/reference-links.html) | How reference and tag links work, and how to change them with `defaults`, configuration profiles and MDM managed app configuration ([reference-links.html](reference-links.html)) |
 | [Privacy Policy](https://emkinter.github.io/ComplianceKitApp/privacy.html) | ComplianceKit doesn’t collect, track or share any data ([privacy.html](privacy.html)) |
 
 ## Support

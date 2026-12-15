@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Configuring Reference Links — ComplianceKit</title>
+  <meta name="description" content="How ComplianceKit links rule references and tags to the web, and how to change those links on Mac, iPhone, iPad and Apple Vision Pro.">
+  <link rel="icon" href="images/icon.png">
+  <link rel="apple-touch-icon" href="images/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html"><img src="images/icon.png" alt="">ComplianceKit</a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="index.html">Overview</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="prose">
+    <h1>Configuring Reference Links</h1>
+    <p class="updated">For administrators of ComplianceKit on Mac, iPhone, iPad and Apple Vision Pro.</p>
+
+    <div class="callout">
+      <p><strong>In short:</strong> every web link on a rule’s References and Tags tabs comes from a setting. ComplianceKit ships with sensible addresses, and you can change, add or remove any of them: with the <code>defaults</code> command or a configuration profile on the Mac, and with MDM managed app configuration on every platform.</p>
+    </div>
+
+    <h2>How it works</h2>
+    <p>When a reference or tag has a web page, ComplianceKit shows it as a grey button with an arrow; clicking it opens the page in the default browser. References and tags without an address stay plain text.</p>
+    <ul>
+      <li><strong>References</strong>, such as the NIST 800-53 control <code>AC-2(1)</code> or <code>CCI-000366</code>, are linked by kind. Each kind has one address, which can include the reference itself.</li>
+      <li><strong>Tags</strong>, such as <code>800-53r5_moderate</code> or <code>cmmc_lvl2</code>, link to the framework they stand for. Tags that describe the rule itself, such as <code>manual</code> or <code>inherent</code>, have no link.</li>
+    </ul>
+    <p>Every address is stored under its own key, so you can change one link without affecting the others.</p>
+
+    <h2>Where settings come from</h2>
+    <p>ComplianceKit looks up each key in this order and uses the first value it finds:</p>
+    <ol>
+      <li><strong>MDM managed app configuration</strong>, on every platform.</li>
+      <li><strong>On the Mac:</strong> a configuration profile for the <code>com.emkinter.ComplianceKit</code> preference domain, then values set with the <code>defaults</code> command.</li>
+      <li><strong>The shipped defaults</strong>, listed below.</li>
+    </ol>
+    <p>Setting a key to an empty string removes that link. Removing your value restores the shipped address.</p>
+
+    <h2>Keys</h2>
+    <h3>References: <code>ReferenceLinks.reference.&lt;kind&gt;</code></h3>
+    <p>The link for every reference of a kind on the References tab. Two placeholders are replaced in the address:</p>
+    <ul>
+      <li><code>{id}</code>: the reference as written in the rule, such as <code>CCI-000366</code> or <code>03.01.20</code>.</li>
+      <li><code>{paddedID}</code>: an 800-53 control or enhancement with two-digit numbers, such as <code>AC-2(1)</code> as <code>AC-02(01)</code>. References that aren’t 800-53 controls get no link.</li>
+    </ul>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Key</th><th>Shown as</th><th>Shipped address</th></tr></thead>
+        <tbody>
+          <tr><td><code>ReferenceLinks.reference.800-53r5</code></td><td>NIST 800-53r5</td><td><code>https://controlfreak.risk-redux.io/controls/{paddedID}</code></td></tr>
+          <tr><td><code>ReferenceLinks.reference.800-171r3</code></td><td>NIST 800-171r3</td><td><code>https://csrc.nist.gov/pubs/sp/800/171/r3/final</code></td></tr>
+          <tr><td><code>ReferenceLinks.reference.cci</code></td><td>CCI</td><td><code>https://www.stigviewer.com/controls/cci/{id}</code></td></tr>
+          <tr><td><code>ReferenceLinks.reference.800-53r4</code></td><td>NIST 800-53r4</td><td>None</td></tr>
+          <tr><td><code>ReferenceLinks.reference.cce</code></td><td>CCE</td><td>None</td></tr>
+          <tr><td><code>ReferenceLinks.reference.srg</code></td><td>SRG</td><td>None</td></tr>
+          <tr><td><code>ReferenceLinks.reference.disa_stig</code></td><td>DISA STIG</td><td>None</td></tr>
+          <tr><td><code>ReferenceLinks.reference.cis_benchmark</code></td><td>CIS Benchmark</td><td>None</td></tr>
+          <tr><td><code>ReferenceLinks.reference.cis_controls_v8</code></td><td>CIS Controls v8</td><td>None</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Tags: <code>ReferenceLinks.tag.&lt;tag&gt;</code></h3>
+    <p>A tag uses the key with its exact name if there is one; otherwise it uses the longest key its name starts with. For example, <code>cmmc_lvl1</code> uses <code>ReferenceLinks.tag.cmmc_lvl1</code>, while a future <code>cmmc_lvl4</code> would use <code>ReferenceLinks.tag.cmmc</code>. Add a key to link a tag that has no link today.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Key</th><th>Shipped address</th></tr></thead>
+        <tbody>
+          <tr><td><code>ReferenceLinks.tag.800-53r5</code></td><td><code>https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final</code></td></tr>
+          <tr><td><code>ReferenceLinks.tag.800-171</code></td><td><code>https://csrc.nist.gov/pubs/sp/800/171/r3/final</code></td></tr>
+          <tr><td><code>ReferenceLinks.tag.cisv8</code></td><td><code>https://www.cisecurity.org/controls/v8</code></td></tr>
+          <tr><td><code>ReferenceLinks.tag.cis_lvl</code></td><td><code>https://www.cisecurity.org/cis-benchmarks</code></td></tr>
+          <tr><td><code>ReferenceLinks.tag.cmmc</code></td><td><code>https://dodcio.defense.gov/CMMC/</code></td></tr>
+          <tr><td><code>ReferenceLinks.tag.cmmc_lvl1</code></td><td><code>https://dodcio.defense.gov/Portals/0/Documents/CMMC/AssessmentGuideL1v2.pdf</code></td></tr>
+          <tr><td><code>ReferenceLinks.tag.cmmc_lvl2</code></td><td><code>https://dodcio.defense.gov/Portals/0/Documents/CMMC/AssessmentGuideL2v2.pdf</code></td></tr>
+          <tr><td><code>ReferenceLinks.tag.cmmc_lvl3</code></td><td><code>https://dodcio.defense.gov/cmmc/Resources-Documentation/</code></td></tr>
+          <tr><td><code>ReferenceLinks.tag.cnssi-1253</code></td><td><code>https://www.cnss.gov/CNSS/issuances/Instructions.cfm</code></td></tr>
+          <tr><td><code>ReferenceLinks.tag.hicp</code></td><td><code>https://405d.hhs.gov/cornerstone/hicp</code></td></tr>
+          <tr><td><code>ReferenceLinks.tag.stig</code></td><td><code>https://www.cyber.mil/stigs/</code></td></tr>
+          <tr><td><code>ReferenceLinks.tag.disa_stig</code></td><td><code>https://www.cyber.mil/stigs/</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="macos">Mac</h2>
+    <h3>With the defaults command</h3>
+    <p>Best for a single Mac. Open ComplianceKit once first, so macOS creates its preferences, then run these commands in Terminal as the user who uses ComplianceKit. Quit and reopen ComplianceKit to see the change.</p>
+    <pre><code># Point a tag at a different page
+defaults write com.emkinter.ComplianceKit "ReferenceLinks.tag.cmmc_lvl3" -string "https://example.com/cmmc"
+
+# Link a reference kind that has no link yet
+defaults write com.emkinter.ComplianceKit "ReferenceLinks.reference.srg" -string "https://example.com/srg/{id}"
+
+# Remove a link
+defaults write com.emkinter.ComplianceKit "ReferenceLinks.tag.hicp" -string ""
+
+# See your changes
+defaults read com.emkinter.ComplianceKit
+
+# Restore the shipped address
+defaults delete com.emkinter.ComplianceKit "ReferenceLinks.tag.cmmc_lvl3"</code></pre>
+    <p>ComplianceKit runs in the App Sandbox; the <code>defaults</code> command stores these values in the app’s own container automatically.</p>
+
+    <h3>With a configuration profile</h3>
+    <p>Best for many Macs. Most MDM solutions have a custom settings or application preferences payload: choose the preference domain <code>com.emkinter.ComplianceKit</code> and add the keys. Values set by a profile are managed, so they take precedence over <code>defaults</code> and users can’t change them. The equivalent profile looks like this:</p>
+    <pre><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd"&gt;
+&lt;plist version="1.0"&gt;
+&lt;dict&gt;
+    &lt;key&gt;PayloadContent&lt;/key&gt;
+    &lt;array&gt;
+        &lt;dict&gt;
+            &lt;key&gt;PayloadType&lt;/key&gt;
+            &lt;string&gt;com.emkinter.ComplianceKit&lt;/string&gt;
+            &lt;key&gt;PayloadIdentifier&lt;/key&gt;
+            &lt;string&gt;com.example.compliancekit.referencelinks.settings&lt;/string&gt;
+            &lt;key&gt;PayloadUUID&lt;/key&gt;
+            &lt;string&gt;6F1C2B9A-1D2E-4F3A-9B8C-7D6E5F4A3B2C&lt;/string&gt;
+            &lt;key&gt;PayloadVersion&lt;/key&gt;
+            &lt;integer&gt;1&lt;/integer&gt;
+            &lt;key&gt;ReferenceLinks.tag.cmmc_lvl3&lt;/key&gt;
+            &lt;string&gt;https://example.com/cmmc&lt;/string&gt;
+            &lt;key&gt;ReferenceLinks.reference.srg&lt;/key&gt;
+            &lt;string&gt;https://example.com/srg/{id}&lt;/string&gt;
+        &lt;/dict&gt;
+    &lt;/array&gt;
+    &lt;key&gt;PayloadDisplayName&lt;/key&gt;
+    &lt;string&gt;ComplianceKit Reference Links&lt;/string&gt;
+    &lt;key&gt;PayloadIdentifier&lt;/key&gt;
+    &lt;string&gt;com.example.compliancekit.referencelinks&lt;/string&gt;
+    &lt;key&gt;PayloadType&lt;/key&gt;
+    &lt;string&gt;Configuration&lt;/string&gt;
+    &lt;key&gt;PayloadUUID&lt;/key&gt;
+    &lt;string&gt;0A9B8C7D-6E5F-4A3B-2C1D-0E9F8A7B6C5D&lt;/string&gt;
+    &lt;key&gt;PayloadVersion&lt;/key&gt;
+    &lt;integer&gt;1&lt;/integer&gt;
+&lt;/dict&gt;
+&lt;/plist&gt;</code></pre>
+    <p>Replace the identifiers with your organization’s, and generate your own UUIDs with <code>uuidgen</code>.</p>
+
+    <h2 id="ios-visionos">iPhone, iPad and Apple Vision Pro</h2>
+    <p>iOS, iPadOS and visionOS have no <code>defaults</code> command. Instead, configure the links with <strong>managed app configuration</strong> from your MDM solution, such as Jamf Pro, Kandji, Microsoft Intune or Apple Business Manager’s built-in device management.</p>
+    <ol>
+      <li>Distribute ComplianceKit as a managed app, for example through Apple Business Manager or Apple School Manager apps and books.</li>
+      <li>In your MDM solution, open ComplianceKit’s app configuration, sometimes called App Config or Managed App Configuration.</li>
+      <li>Add the keys you want to change, using the same names and placeholders as above.</li>
+    </ol>
+    <p>The configuration is a dictionary of keys and strings:</p>
+    <pre><code>&lt;dict&gt;
+    &lt;key&gt;ReferenceLinks.tag.cmmc_lvl3&lt;/key&gt;
+    &lt;string&gt;https://example.com/cmmc&lt;/string&gt;
+    &lt;key&gt;ReferenceLinks.reference.srg&lt;/key&gt;
+    &lt;string&gt;https://example.com/srg/{id}&lt;/string&gt;
+    &lt;key&gt;ReferenceLinks.tag.hicp&lt;/key&gt;
+    &lt;string&gt;&lt;/string&gt;
+&lt;/dict&gt;</code></pre>
+    <p>ComplianceKit reads managed app configuration on every platform, so the same configuration also applies on a Mac if your MDM solution delivers it there. Managed values take precedence over everything else.</p>
+
+    <h2>Troubleshooting</h2>
+    <details>
+      <summary>My change doesn’t show up.</summary>
+      <p>Quit and reopen ComplianceKit, then open the rule again. Check the key’s spelling, including dots and capitalization; key names are case-sensitive, but tag names are matched regardless of case.</p>
+    </details>
+    <details>
+      <summary>A reference shows as plain text instead of a button.</summary>
+      <p>Its kind has no address, the address is empty, or it uses <code>{paddedID}</code> and the reference isn’t an 800-53 control.</p>
+    </details>
+    <details>
+      <summary>My defaults value is ignored on the Mac.</summary>
+      <p>A configuration profile or managed app configuration sets the same key, and managed values take precedence. On the Mac, run <code>sudo profiles show -type configuration</code> to see installed profiles.</p>
+    </details>
+  </main>
+
+  <footer>
+    <nav aria-label="Footer">
+      <a href="index.html">Overview</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+    <p>© 2026 Ekkehard Koch</p>
+  </footer>
+</body>
+</html>
