@@ -85,6 +85,7 @@ main { max-width: 980px; margin: 0 auto; padding: 0 22px; }
   font-weight: 600;
 }
 .badge:hover { text-decoration: none; opacity: 0.9; }
+.testflight { margin: 14px 0 0; font-size: 17px; font-weight: 600; }
 .platforms { margin-top: 14px; color: var(--text-secondary); font-size: 15px; }
 
 .gallery {
