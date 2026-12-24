@@ -69,6 +69,12 @@ a:hover { text-decoration: underline; }
 .nav-links a { color: var(--text-secondary); }
 .nav-links a[aria-current="page"] { color: var(--text); }
 
+/* Only the icon fits beside the links on a phone. */
+@media (max-width: 600px) {
+  .brand { font-size: 0; gap: 0; }
+  .nav-links { gap: 14px; font-size: 13px; white-space: nowrap; }
+}
+
 main { max-width: 980px; margin: 0 auto; padding: 0 22px; }
 
 .hero { text-align: center; padding: 72px 0 40px; }
@@ -86,6 +92,7 @@ main { max-width: 980px; margin: 0 auto; padding: 0 22px; }
 }
 .badge:hover { text-decoration: none; opacity: 0.9; }
 .testflight { margin: 14px 0 0; font-size: 17px; font-weight: 600; }
+.whats-new { margin: 8px 0 0; font-size: 17px; }
 .platforms { margin-top: 14px; color: var(--text-secondary); font-size: 15px; }
 
 .gallery {

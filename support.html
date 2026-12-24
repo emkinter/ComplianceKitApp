@@ -15,6 +15,7 @@
       <a class="brand" href="index.html"><img src="images/icon.png" alt="">ComplianceKit</a>
       <nav class="nav-links" aria-label="Main">
         <a href="index.html">Overview</a>
+        <a href="whats-new.html">What’s New</a>
         <a href="support.html" aria-current="page">Support</a>
         <a href="privacy.html">Privacy</a>
       </nav>
@@ -69,6 +70,21 @@
     <details>
       <summary>Can I use my own mSCP repository or a different branch?</summary>
       <p>Yes. Open Repository Settings to choose another branch of either NIST project, or a local or remote mSCP repository of your own.</p>
+    </details>
+
+    <details>
+      <summary>Can I publish my artifacts and customizations to GitHub?</summary>
+      <p>Yes. It’s optional and off by default. In Repository Settings, turn on <strong>Publish to GitHub</strong>, then choose <strong>GitHub Publishing</strong> and connect your account with an access token. ComplianceKit finds your copies of the two NIST projects, or creates them. On the Generate screen, <strong>Publish to GitHub</strong> then puts the prepared files in <code>build</code> and your tailored baseline and rules in <code>custom</code>, on a branch named <code>compliancekit</code>. When you’re ready, enter a version such as 1.0 and choose <strong>Release</strong> to tag everything you’ve published. Forks of the NIST projects are public; to keep your work private, enter the name of a private repository instead.</p>
+    </details>
+
+    <details>
+      <summary>What can I do with Shortcuts, Siri and Spotlight?</summary>
+      <p>In the Shortcuts app, ComplianceKit has actions to open the library, a baseline or a rule, search the library, get a tailoring summary, generate artifacts, and publish them to GitHub. On the Mac, <strong>Check Compliance</strong> also checks this Mac against a baseline. Generate Artifacts saves in the ComplianceKit folder and returns the files; on the Mac, save artifacts once in the app first so it knows which folder to use. Baselines and rules also appear in Spotlight, where choosing one opens it in the app.</p>
+    </details>
+
+    <details>
+      <summary>Which repositories can I open?</summary>
+      <p>Any repository whose rules use the mSCP 2.0 format, whatever platforms they cover. If it has no baselines, ComplianceKit offers an <code>all_rules</code> baseline for each platform. Rules in the Linux project’s earlier format aren’t supported, and the app tells you when it finds them.</p>
     </details>
 
     <details>

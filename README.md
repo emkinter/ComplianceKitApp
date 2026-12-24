@@ -13,6 +13,7 @@
 <p align="center">
   <a href="https://apps.apple.com/app/id6842030660">App Store</a> ·
   <a href="https://emkinter.github.io/ComplianceKitApp/">Website</a> ·
+  <a href="https://emkinter.github.io/ComplianceKitApp/whats-new.html">What’s New</a> ·
   <a href="https://emkinter.github.io/ComplianceKitApp/support.html">Support</a> ·
   <a href="https://emkinter.github.io/ComplianceKitApp/reference-links.html">Reference Links</a> ·
   <a href="https://emkinter.github.io/ComplianceKitApp/privacy.html">Privacy Policy</a> ·
@@ -47,6 +48,7 @@ ComplianceKit brings NIST’s [macOS Security Compliance Project (mSCP)](https:/
 
 ### Explore the guidance
 - Download the latest stable mSCP release and Linux rules for Ubuntu and Red Hat straight from NIST; everything stays available offline
+- Open any other repository whose rules use the mSCP 2.0 format
 - Baselines such as NIST 800-53, CIS Benchmarks, DISA STIG, CNSSI-1253 and CMMC for macOS, iOS and iPadOS, visionOS, Ubuntu and Red Hat
 - Pick an operating system and release to see exactly the baselines and rules that apply, and what changed since the previous release
 - One search finds baselines, rules and personas across the library, including CCE, 800-53, STIG and CIS references
@@ -66,11 +68,22 @@ ComplianceKit brings NIST’s [macOS Security Compliance Project (mSCP)](https:/
 - Inspect every file before saving; each version of your artifacts gets its own folder
 - On the Mac: save to `~/ComplianceKit`, sign profiles with a keychain certificate, and check this Mac against a baseline with its read-only checks
 
+### Publish to GitHub
+- Optionally publish artifacts and customizations to your own GitHub repository, public or private, and release them with one version tag
+- Off until you turn it on in Repository Settings; you can generate and save artifacts without it
+
+### Shortcuts, Siri and Spotlight
+- Shortcuts actions generate artifacts with a persona’s tailoring, publish them, search the library, summarize tailoring, and open baselines and rules; on the Mac, one checks this Mac against a baseline
+- Find baselines and rules in Spotlight, and open them in the app
+
+See [What’s New](https://emkinter.github.io/ComplianceKitApp/whats-new.html) for which features are in the current beta.
+
 ## Pages
 
 | Page | Description |
 | --- | --- |
 | [Website](https://emkinter.github.io/ComplianceKitApp/) | Introduction to the app, screenshots and features ([index.html](index.html)) |
+| [What’s New](https://emkinter.github.io/ComplianceKitApp/whats-new.html) | New features in the current and next beta ([whats-new.html](whats-new.html)) |
 | [Support](https://emkinter.github.io/ComplianceKitApp/support.html) | Getting started, frequently asked questions and contact ([support.html](support.html)) |
 | [Sources and Attribution](https://emkinter.github.io/ComplianceKitApp/support.html#sources) | The NIST projects ComplianceKit is built on, and their licenses |
 | [Configuring Reference Links](https://emkinter.github.io/ComplianceKitApp/reference-links.html) | How reference and tag links work, and how to change them with `defaults`, configuration profiles and MDM managed app configuration ([reference-links.html](reference-links.html)) |

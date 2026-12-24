@@ -15,6 +15,7 @@
       <a class="brand" href="index.html"><img src="images/icon.png" alt="">ComplianceKit</a>
       <nav class="nav-links" aria-label="Main">
         <a href="index.html">Overview</a>
+        <a href="whats-new.html">What’s New</a>
         <a href="support.html">Support</a>
         <a href="privacy.html" aria-current="page">Privacy</a>
       </nav>
@@ -23,14 +24,14 @@
 
   <main class="prose">
     <h1>Privacy Policy</h1>
-    <p class="updated">Effective December 14, 2026</p>
+    <p class="updated">Effective December 24, 2026</p>
 
     <div class="callout">
-      <p><strong>In short:</strong> ComplianceKit doesn’t collect, track or share any of your data. Everything you create stays on your device.</p>
+      <p><strong>In short:</strong> ComplianceKit doesn’t collect, track or share any of your data. Everything you create stays on your device, unless you publish it to your own GitHub repository.</p>
     </div>
 
     <h2>Data we collect</h2>
-    <p>None. ComplianceKit has no accounts, no analytics, no advertising and no tracking. The developer doesn’t receive any information about you, your devices or how you use the app.</p>
+    <p>None. ComplianceKit needs no account and has no analytics, no advertising and no tracking. The developer doesn’t receive any information about you, your devices or how you use the app.</p>
 
     <h2>Data stored on your device</h2>
     <p>The app keeps the following only on your device, in its own storage:</p>
@@ -40,10 +41,13 @@
       <li>Generate settings, such as the title, organization, author, version and an optional logo you choose</li>
       <li>Your generation history and the artifacts you save, in the folder you choose on the Mac or the ComplianceKit folder in the Files app</li>
     </ul>
-    <p>This data isn’t synced to iCloud or sent anywhere. Deleting the app removes its storage; artifacts you saved to a folder of your choice stay there until you delete them.</p>
+    <p>This data isn’t synced to iCloud, and it’s sent somewhere only when you publish to GitHub, as described below. Deleting the app removes its storage; artifacts you saved to a folder of your choice stay there until you delete them.</p>
 
     <h2>Network connections</h2>
-    <p>ComplianceKit connects to the internet only to download security guidance you ask for, from GitHub (github.com, api.github.com and codeload.github.com), which hosts NIST’s public macOS and Linux Security Compliance Project repositories, or from a repository address you enter. These requests send no personal information. As with any internet connection, GitHub receives your device’s IP address and handles it under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+    <p>ComplianceKit connects to the internet to download security guidance you ask for, from GitHub (github.com, api.github.com and codeload.github.com), which hosts NIST’s public macOS and Linux Security Compliance Project repositories, or from a repository address you enter. These downloads send no personal information. As with any internet connection, GitHub receives your device’s IP address and handles it under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+
+    <h2>Publishing to GitHub</h2>
+    <p>Publishing is optional and off until you turn it on in Repository Settings and connect a GitHub account with an access token you create. The token is kept in your device’s keychain and sent only to GitHub; disconnecting removes it. Turning publishing off keeps the token until you disconnect. When you choose to publish or release, ComplianceKit sends the generated files and your customizations to the GitHub repository you chose. They can include the organization, author and approver names, reasons, exemptions and logo you entered. Forks of NIST’s projects are public, so anyone can see what you publish to them. Folder paths on your device are removed from the generated manifest and provenance files first. The developer has no access to your token or your private repositories.</p>
 
     <h2>Files and folders</h2>
     <p>ComplianceKit reads and writes only the files and folders you choose, such as a local mSCP repository, a logo image or the folder for your artifacts. On the Mac, it remembers the folders you chose so you don’t have to choose them again.</p>
