@@ -80,6 +80,15 @@ ComplianceKit brings NIST’s [macOS Security Compliance Project (mSCP)](https:/
 
 Questions, bug reports and feature requests: [ekkehard@mac.com](mailto:ekkehard@mac.com?subject=ComplianceKit%20Support). See the [Support page](https://emkinter.github.io/ComplianceKitApp/support.html) for answers to common questions.
 
+## Other mSCP tools
+
+ComplianceKit is one of several ways to work with mSCP guidance. These apps are other choices:
+
+- [M.A.C.E. (macOS Advanced Compliance Editor)](https://github.com/MACE-App/MACE): a native Mac app to create, customize, audit and export mSCP baselines
+- [Jamf Compliance Editor](https://github.com/Jamf-Concepts/jamf-compliance-editor): a free Mac app from Jamf Concepts to establish and manage compliance baselines for Apple devices, designed for use with Jamf Pro
+
+ComplianceKit is not affiliated with either project.
+
 ## Sources and attribution
 
 ComplianceKit downloads, displays and helps you tailor content from two open-source projects led by the National Institute of Standards and Technology (NIST):
