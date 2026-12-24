@@ -131,6 +131,7 @@ h3 { font-size: 19px; margin: 28px 0 6px; }
 .card p { margin: 0; color: var(--text-secondary); }
 
 .prose { max-width: 720px; }
+.prose.wide { max-width: 980px; }
 .prose h1 { font-size: 40px; letter-spacing: -0.02em; margin: 56px 0 8px; }
 .prose .updated { color: var(--text-secondary); margin-top: 0; }
 .prose ul { padding-left: 22px; }
@@ -182,3 +183,8 @@ table { border-collapse: collapse; width: 100%; font-size: 14px; }
 th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
 th { font-weight: 600; }
 td code { white-space: nowrap; }
+
+/* Scrolls sideways on a phone instead of squeezing its columns. */
+.comparison { min-width: 820px; }
+.comparison th[scope="row"] { width: 15%; }
+.comparison a { white-space: nowrap; }

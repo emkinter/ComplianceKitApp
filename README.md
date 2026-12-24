@@ -87,6 +87,7 @@ See [What’s New](https://emkinter.github.io/ComplianceKitApp/whats-new.html) f
 | [Support](https://emkinter.github.io/ComplianceKitApp/support.html) | Getting started, frequently asked questions and contact ([support.html](support.html)) |
 | [Sources and Attribution](https://emkinter.github.io/ComplianceKitApp/support.html#sources) | The NIST projects ComplianceKit is built on, and their licenses |
 | [Configuring Reference Links](https://emkinter.github.io/ComplianceKitApp/reference-links.html) | How reference and tag links work, and how to change them with `defaults`, configuration profiles and MDM managed app configuration ([reference-links.html](reference-links.html)) |
+| [MDMs that support mSCP](https://emkinter.github.io/ComplianceKitApp/mdm-support.html) | How device management services work with mSCP baselines ([mdm-support.html](mdm-support.html)) |
 | [Privacy Policy](https://emkinter.github.io/ComplianceKitApp/privacy.html) | ComplianceKit doesn’t collect, track or share any data ([privacy.html](privacy.html)) |
 
 ## Support
@@ -101,6 +102,20 @@ ComplianceKit is one of several ways to work with mSCP guidance. These apps are 
 - [Jamf Compliance Editor](https://github.com/Jamf-Concepts/jamf-compliance-editor): a free Mac app from Jamf Concepts to establish and manage compliance baselines for Apple devices, designed for use with Jamf Pro
 
 ComplianceKit is not affiliated with either project.
+
+## MDMs that support mSCP
+
+| MDM | Support type | How mSCP is supported | Availability / notes | Link |
+|---|---|---|---|---|
+| Jamf Pro | Built-in | Compliance Benchmarks uses mSCP templates, guidance and configurations; the separate Jamf Compliance Editor supports all mSCP baselines | Compliance Benchmarks needs Jamf Pro 11.16 or later, cloud-hosted, with SSO | [Compliance Benchmarks](https://support.jamf.com/en/articles/10932419-compliance-benchmarks-faq), [Compliance Editor](https://trusted.jamf.com/docs/establishing-compliance-baselines) |
+| Addigy | Built-in | Pre-built benchmarks sourced from mSCP and CIS, with monitoring and enforcement | Available | [Pre-built benchmarks](https://support.addigy.com/hc/en-us/articles/11443879062931) |
+| Mosyle Business | Built-in | Hardening and compliance controls that rely on mSCP and other standards | Available; exact baselines not confirmed | [Mosyle Business](https://business.mosyle.com/) |
+| Smplify | Built-in | Applies mSCP baselines through its API and evaluates them continuously | Early access; vendor claims, not independently verified | [Smplify mSCP](https://www.smplify.com/mscp/) |
+| Microsoft Intune | Vendor-documented, manual | Upload the mSCP-generated profile, then use its script in a custom compliance policy | Requires generating the baseline and converting a JSON file | [Microsoft guide](https://techcommunity.microsoft.com/blog/intunecustomersuccess/establish-a-macos-security-baseline-with-mscp-and-microsoft-intune-custom-compli/4568222) |
+| Omnissa Workspace ONE UEM | Vendor-documented, manual | Deploy mSCP-generated profiles and package its script for automated remediation | Requires generating the baseline; the importer tool is provided as-is | [Omnissa tutorial](https://techzone.omnissa.com/resource/enforcing-macos-security-compliance-project-baselines-workspace-one-operational-tutorial) |
+| SimpleMDM | Manual; integration planned | Deploy mSCP-generated custom configuration profiles | Built-in integration is on the roadmap as "Long term" | [mSCP article](https://simplemdm.com/blog/what-is-the-macos-security-compliance-project/), [Roadmap](https://simplemdm.com/roadmap/) |
+
+*Checked December 24, 2026, mainly against vendor and NIST pages. No products were tested.*
 
 ## Sources and attribution
 

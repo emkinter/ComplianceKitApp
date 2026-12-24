@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MDMs that support mSCP — ComplianceKit</title>
+  <meta name="description" content="How Jamf Pro, Addigy, Mosyle, Smplify, Microsoft Intune, Workspace ONE and SimpleMDM support macOS Security Compliance Project (mSCP) baselines.">
+  <link rel="icon" href="images/icon.png">
+  <link rel="apple-touch-icon" href="images/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html"><img src="images/icon.png" alt="">ComplianceKit</a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="index.html">Overview</a>
+        <a href="whats-new.html">What’s New</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="prose wide">
+    <h1>MDMs that support mSCP</h1>
+    <p class="updated">How device management services work with macOS Security Compliance Project (mSCP) baselines.</p>
+
+    <div class="table-wrap" role="region" aria-label="MDMs that support mSCP" tabindex="0">
+      <table class="comparison">
+        <thead><tr><th scope="col">MDM</th><th scope="col">Support type</th><th scope="col">How mSCP is supported</th><th scope="col">Availability / notes</th><th scope="col">Link</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Jamf Pro</th><td>Built-in</td><td>Compliance Benchmarks uses mSCP templates, guidance and configurations; the separate Jamf Compliance Editor supports all mSCP baselines</td><td>Compliance Benchmarks needs Jamf Pro 11.16 or later, cloud-hosted, with SSO</td><td><a href="https://support.jamf.com/en/articles/10932419-compliance-benchmarks-faq">Compliance Benchmarks</a><br><a href="https://trusted.jamf.com/docs/establishing-compliance-baselines">Compliance Editor</a></td></tr>
+          <tr><th scope="row">Addigy</th><td>Built-in</td><td>Pre-built benchmarks sourced from mSCP and CIS, with monitoring and enforcement</td><td>Available</td><td><a href="https://support.addigy.com/hc/en-us/articles/11443879062931">Pre-built benchmarks</a></td></tr>
+          <tr><th scope="row">Mosyle Business</th><td>Built-in</td><td>Hardening and compliance controls that rely on mSCP and other standards</td><td>Available; exact baselines not confirmed</td><td><a href="https://business.mosyle.com/">Mosyle Business</a></td></tr>
+          <tr><th scope="row">Smplify</th><td>Built-in</td><td>Applies mSCP baselines through its API and evaluates them continuously</td><td>Early access; vendor claims, not independently verified</td><td><a href="https://www.smplify.com/mscp/">Smplify mSCP</a></td></tr>
+          <tr><th scope="row">Microsoft Intune</th><td>Vendor-documented, manual</td><td>Upload the mSCP-generated profile, then use its script in a custom compliance policy</td><td>Requires generating the baseline and converting a JSON file</td><td><a href="https://techcommunity.microsoft.com/blog/intunecustomersuccess/establish-a-macos-security-baseline-with-mscp-and-microsoft-intune-custom-compli/4568222">Microsoft guide</a></td></tr>
+          <tr><th scope="row">Omnissa Workspace ONE UEM</th><td>Vendor-documented, manual</td><td>Deploy mSCP-generated profiles and package its script for automated remediation</td><td>Requires generating the baseline; the importer tool is provided as-is</td><td><a href="https://techzone.omnissa.com/resource/enforcing-macos-security-compliance-project-baselines-workspace-one-operational-tutorial">Omnissa tutorial</a></td></tr>
+          <tr><th scope="row">SimpleMDM</th><td>Manual; integration planned</td><td>Deploy mSCP-generated custom configuration profiles</td><td>Built-in integration is on the roadmap as “Long term”</td><td><a href="https://simplemdm.com/blog/what-is-the-macos-security-compliance-project/">mSCP article</a><br><a href="https://simplemdm.com/roadmap/">Roadmap</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p><em>Checked December 24, 2026, mainly against vendor and NIST pages. No products were tested.</em></p>
+  </main>
+
+  <footer>
+    <nav aria-label="Footer">
+      <a href="index.html">Overview</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+    <p>© 2026 Ekkehard Koch</p>
+  </footer>
+</body>
+</html>
