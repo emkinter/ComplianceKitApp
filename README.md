@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Security guidance. Ready to make yours.</strong><br>
-  Browse, tailor and generate NIST’s macOS and Linux security compliance baselines in one native app.<br>
+  Customize NIST’s macOS and Linux security baselines, rule by rule, in a fast, native app.<br>
   For Mac, iPhone, iPad and Apple Vision Pro.
 </p>
 
@@ -33,7 +33,7 @@ One purchase covers every platform: download ComplianceKit on each of your devic
 
 ## Overview
 
-ComplianceKit brings NIST’s [macOS Security Compliance Project (mSCP)](https://github.com/usnistgov/macos_security) and [Linux Security Compliance Project (LSCP)](https://github.com/usnistgov/linux_security) together in one app for IT administrators and security teams. Browse every rule and baseline, tailor them for each operating system release, and generate the artifacts you deploy, with no Python, Java or other runtimes to install.
+ComplianceKit brings NIST’s [macOS Security Compliance Project (mSCP)](https://github.com/usnistgov/macos_security) and [Linux Security Compliance Project (LSCP)](https://github.com/usnistgov/linux_security) together in one app for IT administrators and security teams. It’s fast and native on Mac, iPhone, iPad and Apple Vision Pro, and keeps everything available offline. Customize every rule, set your organization’s values, build personas for each operating system release, and generate everything you deploy from whichever device you’re on.
 
 <p align="center">
   <img src="images/01-browse-baselines.jpg" width="180" alt="Baselines for macOS 27 Golden Gate">
