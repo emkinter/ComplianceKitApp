@@ -96,12 +96,15 @@ Questions, bug reports and feature requests: [ekkehard@mac.com](mailto:ekkehard@
 
 ## Other mSCP tools
 
-ComplianceKit is one of several ways to work with mSCP guidance. These apps are other choices:
+ComplianceKit is one of several ways to work with mSCP guidance. These are other choices:
 
 - [M.A.C.E. (macOS Advanced Compliance Editor)](https://github.com/MACE-App/MACE): a native Mac app to create, customize, audit and export mSCP baselines
 - [Jamf Compliance Editor](https://github.com/Jamf-Concepts/jamf-compliance-editor): a free Mac app from Jamf Concepts to establish and manage compliance baselines for Apple devices, designed for use with Jamf Pro
+- [WOMBAT (Workspace ONE Managed Baselines Authoring Tool)](https://www.mattcoppinger.com/projects/wombat): a Mac app to customize mSCP-based baselines for Apple devices and deploy them with Workspace ONE UEM
+- [Baseline Editor](https://github.com/patent-ed/baseline-editor): an open-source Mac app to browse and tailor mSCP 2.0 baselines, then build them with mSCP’s own tools
+- [mSCP’s own tailoring](https://pages.nist.gov/macos_security/baselines/tailoring-a-baseline/): the project’s command-line option to include or exclude rules and set your organization’s values
 
-ComplianceKit is not affiliated with either project.
+ComplianceKit is not affiliated with any of these projects.
 
 ## MDMs that support mSCP
 
